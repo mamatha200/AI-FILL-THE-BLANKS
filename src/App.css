@@ -1,0 +1,50 @@
+
+
+h1 {
+  text-align: center;
+  color: #16040de6;
+  margin-bottom: 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 200px;
+  background: #c1b0f4;
+  border-radius: 16px;
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.1);
+}
+
+textarea {
+  width: 100%;
+  padding: 20px;
+  font-size: 20px;
+  border: 2px solid #0e0101;
+  border-radius: 10px;
+  resize: none;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+textarea:focus {
+  border-color: #f00d77;
+}
+
+.suggestion {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #555;
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.suggestion:hover {
+  background: #e6e6e6;
+}
+
+.clickable {
+  font-weight: bold;
+  color: #007bff;
+}
